@@ -5,7 +5,7 @@
 
 **Authors:** Abdulaziz Alfaraj, Hassan Al Nasser, Mohammed Al Naser
 
-**Project Title:** WF-Diff Extensions: Improving Underwater Image Restoration Metrics
+**Project Title:** WaveLift: Fast Frequency-Guided Underwater Restoration
 
 ### Problem Statement / Idea
 Underwater images often suffer from complex and diverse degradations (e.g., color shift, haze/turbidity, low contrast, and detail loss), which reduces visual quality and harms downstream vision tasks. WF-Diff repository by Chen Zhao and Abigail is a strong Underwater Image Enhancement/Restoration framework that leverages frequency-domain modeling (wavelet/Fourier interaction) together with diffusion-based refinement. However, there is still room to improve restoration quality and evaluation performance under consistent experimental settings.
